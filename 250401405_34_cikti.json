@@ -1,0 +1,72 @@
+{
+  "pencere_saniye": 300,
+  "ozet": {
+    "toplam": 11,
+    "basarili": 9,
+    "basarisiz": 1,
+    "gecersiz": 1,
+    "bulgu": 3
+  },
+  "bulgular": [
+    {
+      "tur": "Şüpheli eşzamanlı oturum",
+      "kullanici": "arda_05",
+      "onceki": {
+        "zaman": "2026-12-20T10:00:00Z",
+        "ip": "10.5.5.11",
+        "satir": 1
+      },
+      "yeni": {
+        "zaman": "2026-12-20T10:05:00Z",
+        "ip": "10.5.5.22",
+        "satir": 4
+      },
+      "fark_saniye": 300,
+      "farkli_ip_sayisi": 2,
+      "severity": "Medium",
+      "öneri": "Girişleri kullanıcıyla doğrula. VPN veya ağ geçişi olup olmadığını ve oturumların kapanış saatlerini kontrol et."
+    },
+    {
+      "tur": "Şüpheli eşzamanlı oturum",
+      "kullanici": "ece_05",
+      "onceki": {
+        "zaman": "2026-12-20T10:12:00Z",
+        "ip": "10.5.5.41",
+        "satir": 7
+      },
+      "yeni": {
+        "zaman": "2026-12-20T10:14:00Z",
+        "ip": "10.5.5.52",
+        "satir": 8
+      },
+      "fark_saniye": 120,
+      "farkli_ip_sayisi": 2,
+      "severity": "Medium",
+      "öneri": "Girişleri kullanıcıyla doğrula. VPN veya ağ geçişi olup olmadığını ve oturumların kapanış saatlerini kontrol et."
+    },
+    {
+      "tur": "Şüpheli eşzamanlı oturum",
+      "kullanici": "ece_05",
+      "onceki": {
+        "zaman": "2026-12-20T10:14:00Z",
+        "ip": "10.5.5.52",
+        "satir": 8
+      },
+      "yeni": {
+        "zaman": "2026-12-20T10:15:00Z",
+        "ip": "10.5.5.53",
+        "satir": 9
+      },
+      "fark_saniye": 60,
+      "farkli_ip_sayisi": 3,
+      "severity": "High",
+      "öneri": "Girişleri kullanıcıyla doğrula. VPN veya ağ geçişi olup olmadığını ve oturumların kapanış saatlerini kontrol et."
+    }
+  ],
+  "gecersiz_satirlar": [
+    {
+      "satir": 11,
+      "neden": "Geçersiz IP adresi"
+    }
+  ]
+}
